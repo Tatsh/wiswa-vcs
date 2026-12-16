@@ -21,7 +21,6 @@ dataclasses
 datatable
 datatables
 debugpy
-delenv
 devrelease
 docstrings
 doctree
