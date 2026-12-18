@@ -677,7 +677,8 @@ def _make_gh_api(mocker: MockerFixture) -> MagicMock:
 
 def _patch_token(
         mocker: MockerFixture,
-        token: str | None = 'gh-token') -> None:  # ruff: ignore[hardcoded-password-default]
+        token: str | None = 'gh-token'  # ruff: ignore[hardcoded-password-parameter-default]
+) -> None:
     mocker.patch('wiswa.vcs.github.get_github_token', return_value=token)
 
 

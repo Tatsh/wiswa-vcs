@@ -545,7 +545,8 @@ def test_desired_gitlab_badges_non_python_strips_language_specific() -> None:
 
 def _patch_gitlab_token(
         mocker: MockerFixture,
-        token: str | None = 'gl-token') -> None:  # ruff: ignore[hardcoded-password-default]
+        token: str | None = 'gl-token'  # ruff: ignore[hardcoded-password-parameter-default]
+) -> None:
     mocker.patch('wiswa.vcs.gitlab.get_gitlab_token', return_value=token)
 
 
